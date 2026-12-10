@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "vyg": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://api.vyg.app/mcp"
+      ]
+    }
+  }
+}

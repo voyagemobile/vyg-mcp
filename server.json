@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.vyg/mcp",
+  "title": "VYG",
+  "description": "Customer data warehouse, email, SMS, workflows, human conversations, and stack audit via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.vyg.ai",
+  "icons": [
+    {
+      "src": "https://www.vyg.ai/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
+    {
+      "src": "https://www.vyg.ai/assets/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.vyg.app/mcp"
+    }
+  ]
+}

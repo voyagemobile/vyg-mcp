@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "vyg": {
+      "serverUrl": "https://api.vyg.app/mcp"
+    }
+  }
+}

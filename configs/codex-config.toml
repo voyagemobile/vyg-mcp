@@ -1,0 +1,4 @@
+# Add to ~/.codex/config.toml (or run: codex mcp add vyg --url https://api.vyg.app/mcp && codex mcp login vyg)
+
+[mcp_servers.vyg]
+url = "https://api.vyg.app/mcp"
