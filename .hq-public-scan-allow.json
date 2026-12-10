@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "path": ".claude-plugin/plugin.json",
+      "pattern": "service@vyg\\.ai",
+      "rule": "pii/email",
+      "reason": "Official public VYG support contact email required by Claude Plugin Directory manifest"
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "pattern": "\"repository\": \"https://github\\.com/",
+      "rule": "ref/repo-or-pr",
+      "reason": "Canonical URL of this public repository itself required by Claude Plugin Directory manifest"
+    },
+    {
+      "path": "README.md",
+      "pattern": "service@vyg\\.ai",
+      "rule": "pii/email",
+      "reason": "Official public VYG support contact email listed under Links and Support"
+    }
+  ]
+}

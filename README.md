@@ -59,6 +59,26 @@ If your desktop environment requires a local stdio bridge, copy [`configs/claude
 2. Add a new connector named `VYG` with URL `https://api.vyg.app/mcp` (or `https://api.vyg.app/mcp/start` for new account signup with authentication disabled).
 3. Save, finish the browser OAuth approval flow, and enable the VYG connector in chat.
 
+### Claude Plugin (MCP Connector + 3 Built-In Skills)
+
+This repository also ships as a validated Claude Plugin (`.claude-plugin/plugin.json`, `.mcp.json`, and `skills/`) bundling the remote `vyg` MCP connector (`https://api.vyg.app/mcp`) with three marketing-stack skills:
+
+- **`vyg-stack-audit`:** Read-only audit of your customer data warehouse, email deliverability, SMS, sign-up forms, workflows, and human-agent conversation insights.
+- **`vyg-workflow-builder`:** Draft-first builder for event-driven email, SMS, and trained human-agent conversation workflows, email templates, broadcasts, sign-up forms, and discounts with strict pre-send preview and confirmation gates.
+- **`vyg-migration-planner`:** End-to-end migration planner mapping HubSpot, Klaviyo, n8n, Attentive, or Postscript setups into VYG Profiles, Flows, Email, SMS, and human-agent Conversations.
+
+Install in Claude Code:
+
+```bash
+/plugin install vyg --marketplace voyagemobile/vyg-mcp
+```
+
+Or test directly from a local clone:
+
+```bash
+claude --plugin-dir .
+```
+
 ### Claude Code
 
 Run [`configs/claude-code.sh`](configs/claude-code.sh) or paste the command directly:
@@ -191,6 +211,10 @@ Every exposed tool declares explicit MCP annotations (`title`, `readOnlyHint`, `
 
 ## Repository Contents
 
+- `.claude-plugin/plugin.json`: Claude Plugin Directory manifest (`vyg@1.0.0`, MIT)
+- `.claude-plugin/icon.png`: 512x512 VYG plugin icon
+- `.mcp.json`: Bundled remote Streamable HTTP MCP definition (`https://api.vyg.app/mcp`)
+- `skills/`: Three Claude plugin skills (`vyg-stack-audit`, `vyg-workflow-builder`, `vyg-migration-planner`)
 - `server.json`: Official MCP Registry manifest (`ai.vyg/mcp`, schema `2025-12-11`)
 - `configs/claude-desktop.json`: Claude Desktop stdio bridge config via `mcp-remote`
 - `configs/cursor-mcp.json`: Cursor Streamable HTTP config
@@ -205,4 +229,4 @@ Every exposed tool declares explicit MCP annotations (`title`, `readOnlyHint`, `
 - Connect Guide (human & assistant readable): [https://www.vyg.ai/connect](https://www.vyg.ai/connect)
 - Documentation: [https://docs.vyg.ai/ai](https://docs.vyg.ai/ai)
 - Privacy Policy: [https://www.vyg.ai/privacy](https://www.vyg.ai/privacy)
-- Contact & Support: [https://www.vyg.ai/connect](https://www.vyg.ai/connect)
+- Contact & Support: `service@vyg.ai` ([https://www.vyg.ai/connect](https://www.vyg.ai/connect))
