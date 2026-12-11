@@ -13,6 +13,8 @@ Connect any website, store, or API into a unified **customer data warehouse** (V
 - **Glama Connector Listing:** [https://glama.ai/mcp/connectors/ai.vyg/mcp](https://glama.ai/mcp/connectors/ai.vyg/mcp)
 - **Privacy & Terms:** [https://www.vyg.ai/privacy](https://www.vyg.ai/privacy) | [https://www.vyg.ai/terms](https://www.vyg.ai/terms)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-voyagemobile-vyg-mcp-e41f2848/badge.svg)](https://www.tensorblock.co/mcp/servers/github-voyagemobile-vyg-mcp-e41f2848)
+
 [![VYG MCP connector](https://glama.ai/mcp/connectors/ai.vyg/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.vyg/mcp)
 
 ---
