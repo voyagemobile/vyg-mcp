@@ -5,7 +5,9 @@ Connect any website, store, or API into a unified **customer data warehouse** (V
 - **Official MCP Registry ID:** `ai.vyg/mcp` (`v1.1.0`)
 - **Account MCP Endpoint:** `https://api.vyg.app/mcp` (Streamable HTTP, OAuth 2.1 + PKCE + DCR + CIMD)
 - **Public Onboarding Endpoint:** `https://api.vyg.app/mcp/start` (Streamable HTTP, passwordless 6-digit email code signup)
-- **MCP Hub & Live Tool Catalog:** [https://www.vyg.ai/mcp](https://www.vyg.ai/mcp) | [https://www.vyg.ai/mcp/tools](https://www.vyg.ai/mcp/tools)
+- **MCP Hub, Playbooks & Tool Catalog:** [https://www.vyg.ai/mcp](https://www.vyg.ai/mcp) | [23 Runnable Playbooks](https://www.vyg.ai/mcp/use-cases) | [All 55 Tools](https://www.vyg.ai/mcp/tools)
+- **6-Model Attribution & Stack Calculator:** [https://www.vyg.ai/attribution](https://www.vyg.ai/attribution) | [15-Tool Stack Savings Calculator](https://www.vyg.ai/tools/stack-consolidation-calculator)
+- **Comparisons (32 Platforms):** [https://www.vyg.ai/compare](https://www.vyg.ai/compare) (Resend, Loops, Klaviyo, Omnisend, HubSpot, Segment, Triple Whale, Northbeam, Hyros, PostHog, n8n, and more)
 - **Connect Guide:** [https://www.vyg.ai/connect](https://www.vyg.ai/connect)
 - **API & AI Documentation:** [https://docs.vyg.ai/ai](https://docs.vyg.ai/ai)
 - **Glama Connector Listing:** [https://glama.ai/mcp/connectors/ai.vyg/mcp](https://glama.ai/mcp/connectors/ai.vyg/mcp)
@@ -108,7 +110,7 @@ This repository ships as a validated Claude Plugin (`.claude-plugin/plugin.json`
 - **`vyg-attribution-and-website-setup`:** Connect website pixel (`vyg.js`), store connectors, REST API, and signed webhooks into VYG Profiles (customer data warehouse), verify 6-model multi-touch attribution and Meta CAPI readiness, and audit or draft email, SMS, workflows, and trained human-agent conversations without leaving chat.
 - **`vyg-stack-audit`:** Read-only 6-pillar audit of your customer data warehouse, email deliverability, SMS, sign-up forms, workflows, and trained human-agent conversation insights with rubric-scored recommendations.
 - **`vyg-workflow-builder`:** Draft-first builder for event-driven email, SMS, and trained human-agent conversation workflows, email templates, broadcasts, sign-up forms, and discounts with strict pre-send preview and confirmation gates.
-- **`vyg-migration-planner`:** End-to-end migration planner mapping HubSpot, Klaviyo, n8n, Attentive, or Postscript setups into VYG Profiles, Flows, Email, SMS, and trained human-agent Conversations.
+- **`vyg-migration-planner`:** End-to-end migration planner mapping Resend, Loops (`loops.so`), Klaviyo, Omnisend, HubSpot, Segment, Triple Whale, Northbeam, n8n, Attentive, or Postscript setups into VYG Profiles (`$0/mo` ClickHouse customer data warehouse), 6-model Attribution, `$5/10k` Email, SMS, Workflows, and trained human-agent Conversations.
 
 Install in Claude Code:
 
@@ -279,7 +281,9 @@ Every exposed tool declares explicit MCP annotations (`title`, `readOnlyHint`, `
 
 ## Links and Support
 
-- VYG MCP Hub: [https://www.vyg.ai/mcp](https://www.vyg.ai/mcp)
+- VYG MCP Hub & 23 Playbooks: [https://www.vyg.ai/mcp](https://www.vyg.ai/mcp) | [https://www.vyg.ai/mcp/use-cases](https://www.vyg.ai/mcp/use-cases)
+- 6-Model Attribution & Stack Calculator: [https://www.vyg.ai/attribution](https://www.vyg.ai/attribution) | [https://www.vyg.ai/tools/stack-consolidation-calculator](https://www.vyg.ai/tools/stack-consolidation-calculator)
+- 32 Platform Comparisons: [https://www.vyg.ai/compare](https://www.vyg.ai/compare)
 - Connect Guide (human & assistant readable): [https://www.vyg.ai/connect](https://www.vyg.ai/connect)
 - Documentation: [https://docs.vyg.ai/ai](https://docs.vyg.ai/ai)
 - Privacy Policy: [https://www.vyg.ai/privacy](https://www.vyg.ai/privacy)
