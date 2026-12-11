@@ -2,9 +2,14 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.vyg/mcp",
   "title": "VYG",
-  "description": "Customer data warehouse, email, SMS, workflows, human conversations, and stack audit via MCP.",
-  "version": "1.0.0",
+  "description": "Websites & APIs to customer data warehouse, attribution, Meta CAPI, email, SMS, flows, human agents.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.vyg.ai",
+  "repository": {
+    "url": "https://github.com/voyagemobile/vyg-mcp",
+    "source": "github",
+    "id": "1491919509"
+  },
   "icons": [
     {
       "src": "https://www.vyg.ai/assets/icon-512.png",

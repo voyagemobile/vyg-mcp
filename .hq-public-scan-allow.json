@@ -14,10 +14,22 @@
       "reason": "Canonical URL of this public repository itself required by Claude Plugin Directory manifest"
     },
     {
+      "path": "server.json",
+      "pattern": "\"url\": \"https://github\\.com/",
+      "rule": "ref/repo-or-pr",
+      "reason": "Canonical URL of this public repository required by Official MCP Registry server.json repository metadata"
+    },
+    {
       "path": "README.md",
       "pattern": "service@vyg\\.ai",
       "rule": "pii/email",
       "reason": "Official public VYG support contact email listed under Links and Support"
+    },
+    {
+      "path": "llms-install.md",
+      "pattern": "service@vyg\\.ai",
+      "rule": "pii/email",
+      "reason": "Official public VYG support contact email listed in Cline installation instructions"
     }
   ]
 }

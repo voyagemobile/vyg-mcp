@@ -1,7 +1,7 @@
 {
   "name": "vyg",
-  "version": "1.0.0",
-  "description": "Connect Claude to VYG's customer data warehouse, email, SMS, workflows, and trained human-agent conversations over remote MCP with built-in stack audit, workflow builder, and migration planning skills.",
+  "version": "1.1.0",
+  "description": "Connect Claude to VYG over OAuth 2.1 MCP to wire any website and API into a unified customer data warehouse, 6-model multi-touch attribution, Meta CAPI, email, SMS, workflows, and trained human-agent conversations.",
   "author": {
     "name": "VYG (Voyage Mobile, Inc.)",
     "email": "service@vyg.ai",
@@ -16,9 +16,12 @@
     "vyg",
     "mcp",
     "customer-data-warehouse",
+    "attribution",
+    "meta-capi",
     "email-marketing",
     "sms-marketing",
     "workflows",
+    "human-conversations",
     "marketing-stack",
     "klaviyo-migration",
     "hubspot-migration"
