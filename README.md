@@ -2,9 +2,10 @@
 
 Connect any website, store, or API into a unified **customer data warehouse** (VYG Profiles), **6-model multi-touch attribution**, **Meta CAPI**, **email**, **SMS**, **event-driven workflows**, and **trained human-agent conversations** directly from Claude, ChatGPT, Claude Code, Cursor, Windsurf, Codex, Grok, Cline, or any Streamable HTTP MCP client.
 
-- **Official MCP Registry ID:** `ai.vyg/mcp` (`v1.1.0`)
+- **Official MCP Registry ID:** `ai.vyg/mcp` (`v1.2.0`)
 - **Account MCP Endpoint:** `https://api.vyg.app/mcp` (Streamable HTTP, OAuth 2.1 + PKCE + DCR + CIMD)
 - **Public Onboarding Endpoint:** `https://api.vyg.app/mcp/start` (Streamable HTTP, passwordless 6-digit email code signup)
+- **Node.js & TypeScript Starters (MIT):** [https://github.com/voyagemobile/vyg-starters](https://github.com/voyagemobile/vyg-starters) (`@vyg/events-client`, Next.js pixel, Resend & Loops adapters, Stripe PLG webhooks, Meta CAPI dedup)
 - **MCP Hub, Playbooks & Tool Catalog:** [https://www.vyg.ai/mcp](https://www.vyg.ai/mcp) | [23 Runnable Playbooks](https://www.vyg.ai/mcp/use-cases) | [All 55 Tools](https://www.vyg.ai/mcp/tools)
 - **6-Model Attribution & Stack Calculator:** [https://www.vyg.ai/attribution](https://www.vyg.ai/attribution) | [15-Tool Stack Savings Calculator](https://www.vyg.ai/tools/stack-consolidation-calculator)
 - **Comparisons (32 Platforms):** [https://www.vyg.ai/compare](https://www.vyg.ai/compare) (Resend, Loops, Klaviyo, Omnisend, HubSpot, Segment, Triple Whale, Northbeam, Hyros, PostHog, n8n, and more)
@@ -103,11 +104,12 @@ claude mcp add --transport http vyg-start https://api.vyg.app/mcp/start
 
 Run `/mcp` inside Claude Code to verify the connection and complete browser OAuth sign-in.
 
-### Claude Plugin (`v1.1.0`, MCP Connector + 4 Built-In Skills)
+### Claude Plugin (`v1.2.0`, MCP Connector + 5 Built-In Skills)
 
-This repository ships as a validated Claude Plugin (`.claude-plugin/plugin.json`, `.mcp.json`, and `skills/`) bundling the remote `vyg` MCP connector (`https://api.vyg.app/mcp`) with four marketing-stack skills:
+This repository ships as a validated Claude Plugin (`.claude-plugin/plugin.json`, `.mcp.json`, and `skills/`) bundling the remote `vyg` MCP connector (`https://api.vyg.app/mcp`) with five marketing-stack skills:
 
 - **`vyg-attribution-and-website-setup`:** Connect website pixel (`vyg.js`), store connectors, REST API, and signed webhooks into VYG Profiles (customer data warehouse), verify 6-model multi-touch attribution and Meta CAPI readiness, and audit or draft email, SMS, workflows, and trained human-agent conversations without leaving chat.
+- **`vyg-email-migration`:** Dedicated end-to-end migration playbook for Resend, Loops (`loops.so`), Klaviyo, and Omnisend into VYG Profiles (`$0/mo` ClickHouse customer data warehouse), 6-model attribution, Meta CAPI, `$5/10k` verified SES email, SMS, Workflows, and trained human-agent Conversations with fail-closed suppression imports first.
 - **`vyg-stack-audit`:** Read-only 6-pillar audit of your customer data warehouse, email deliverability, SMS, sign-up forms, workflows, and trained human-agent conversation insights with rubric-scored recommendations.
 - **`vyg-workflow-builder`:** Draft-first builder for event-driven email, SMS, and trained human-agent conversation workflows, email templates, broadcasts, sign-up forms, and discounts with strict pre-send preview and confirmation gates.
 - **`vyg-migration-planner`:** End-to-end migration planner mapping Resend, Loops (`loops.so`), Klaviyo, Omnisend, HubSpot, Segment, Triple Whale, Northbeam, n8n, Attentive, or Postscript setups into VYG Profiles (`$0/mo` ClickHouse customer data warehouse), 6-model Attribution, `$5/10k` Email, SMS, Workflows, and trained human-agent Conversations.
@@ -243,11 +245,12 @@ Browse the full capability catalog at [https://www.vyg.ai/mcp/tools](https://www
 - **Authorization Endpoint:** `https://vyg.app/auth/mcp/authorize`
 - **Token Endpoint:** `https://vyg.app/api/auth/mcp/token`
 
-### OAuth Scopes (31 Granular Permissions)
+### OAuth Scopes (33 Granular Permissions)
 
 | Domain | Scopes |
 |---|---|
 | Brand & Account | `brand:read`, `brand:write`, `keys:manage` |
+| Calendar | `calendar:read`, `calendar:write` |
 | Campaigns & Discounts | `campaigns:read`, `campaigns:write`, `discounts:write` |
 | Customer Data Warehouse & Commerce | `cdp:read`, `commerce:read`, `customers:read`, `events:read` |
 | Contacts & Segments | `contacts:read`, `contacts:read-phone`, `contacts:write`, `segments:read`, `segments:write` |
@@ -257,6 +260,8 @@ Browse the full capability catalog at [https://www.vyg.ai/mcp/tools](https://www
 | MCP Core | `mcp:read`, `mcp:tools`, `mcp:write` |
 | Sign-Up Forms | `signup_forms:read`, `signup_forms:write` |
 
+Live RFC 9728 metadata at `https://api.vyg.app/.well-known/oauth-protected-resource` additionally advertises `mcp:grant` for delegated OAuth scope grants (34 total entries).
+
 ### Write Safety and Confirmation Gates
 
 Every exposed tool declares explicit MCP annotations (`title`, `readOnlyHint`, `destructiveHint`, `idempotentHint`, `openWorldHint`). State-changing operations require matching OAuth write scopes, enforce brand-admin permissions on live sends, and require explicit confirmation parameters before publishing sign-up forms, activating campaigns, sending email broadcasts, importing opted-in contacts, or triggering billing actions.
@@ -265,12 +270,12 @@ Every exposed tool declares explicit MCP annotations (`title`, `readOnlyHint`, `
 
 ## Repository Contents
 
-- `.claude-plugin/plugin.json`: Claude Plugin Directory manifest (`vyg@1.1.0`, MIT)
+- `.claude-plugin/plugin.json`: Claude Plugin Directory manifest (`vyg@1.2.0`, MIT)
 - `.claude-plugin/icon.png`: 512x512 VYG plugin icon
 - `assets/icon-400.png`: 400x400 square PNG icon for IDE marketplace submissions (Cline)
 - `.mcp.json`: Bundled remote Streamable HTTP MCP definition (`https://api.vyg.app/mcp`)
-- `skills/`: Four Claude plugin skills (`vyg-attribution-and-website-setup`, `vyg-stack-audit`, `vyg-workflow-builder`, `vyg-migration-planner`)
-- `server.json`: Official MCP Registry manifest (`ai.vyg/mcp@1.1.0`, schema `2025-12-11`)
+- `skills/`: Five Claude plugin skills (`vyg-attribution-and-website-setup`, `vyg-email-migration`, `vyg-stack-audit`, `vyg-workflow-builder`, `vyg-migration-planner`)
+- `server.json`: Official MCP Registry manifest (`ai.vyg/mcp@1.2.0`, schema `2025-12-11`)
 - `llms-install.md`: Agent-readable one-click installation instructions (Cline, Claude Code, Cursor, Codex, Windsurf)
 - `configs/claude-desktop.json`: Claude Desktop stdio bridge config via `mcp-remote`
 - `configs/cursor-mcp.json`: Cursor Streamable HTTP config
@@ -281,6 +286,7 @@ Every exposed tool declares explicit MCP annotations (`title`, `readOnlyHint`, `
 
 ## Links and Support
 
+- VYG Starters (MIT Node/TypeScript Templates & Events Client): [https://github.com/voyagemobile/vyg-starters](https://github.com/voyagemobile/vyg-starters)
 - VYG MCP Hub & 23 Playbooks: [https://www.vyg.ai/mcp](https://www.vyg.ai/mcp) | [https://www.vyg.ai/mcp/use-cases](https://www.vyg.ai/mcp/use-cases)
 - 6-Model Attribution & Stack Calculator: [https://www.vyg.ai/attribution](https://www.vyg.ai/attribution) | [https://www.vyg.ai/tools/stack-consolidation-calculator](https://www.vyg.ai/tools/stack-consolidation-calculator)
 - 32 Platform Comparisons: [https://www.vyg.ai/compare](https://www.vyg.ai/compare)

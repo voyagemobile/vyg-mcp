@@ -3,7 +3,7 @@
   "name": "ai.vyg/mcp",
   "title": "VYG",
   "description": "Websites & APIs to customer data warehouse, attribution, Meta CAPI, email, SMS, flows, human agents.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://www.vyg.ai",
   "repository": {
     "url": "https://github.com/voyagemobile/vyg-mcp",

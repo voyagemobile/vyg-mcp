@@ -1,6 +1,6 @@
 {
   "name": "vyg",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Connect Claude to VYG over OAuth 2.1 MCP to wire any website and API into a unified customer data warehouse, 6-model multi-touch attribution, Meta CAPI, email, SMS, workflows, and trained human-agent conversations.",
   "author": {
     "name": "VYG (Voyage Mobile, Inc.)",

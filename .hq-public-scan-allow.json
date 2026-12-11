@@ -26,6 +26,18 @@
       "reason": "Official public VYG support contact email listed under Links and Support"
     },
     {
+      "path": "README.md",
+      "pattern": "https://github\\.com/",
+      "rule": "ref/repo-or-pr",
+      "reason": "Canonical public URL of VYG companion MIT starter templates repository"
+    },
+    {
+      "path": "skills/vyg-email-migration/SKILL.md",
+      "pattern": "https://github\\.com/",
+      "rule": "ref/repo-or-pr",
+      "reason": "Canonical public URL of VYG companion MIT starter templates repository"
+    },
+    {
       "path": "llms-install.md",
       "pattern": "service@vyg\\.ai",
       "rule": "pii/email",
