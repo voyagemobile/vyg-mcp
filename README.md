@@ -6,6 +6,7 @@ Connect any website, store, or API into a unified **customer data warehouse** (V
 - **Account MCP Endpoint:** `https://api.vyg.app/mcp` (Streamable HTTP, OAuth 2.1 + PKCE + DCR + CIMD)
 - **Public Onboarding Endpoint:** `https://api.vyg.app/mcp/start` (Streamable HTTP, passwordless 6-digit email code signup)
 - **Standalone `@vyg/events` SDK (MIT, Dual ESM + CJS):** [https://github.com/voyagemobile/vyg-events](https://github.com/voyagemobile/vyg-events) (`npm install github:voyagemobile/vyg-events`, zero-dependency HMAC-SHA256 event signing, Meta CAPI `event_id` deduplication, and timing-safe webhook verification)
+- **Standalone `@vyg/pixel` Browser & TS SDK (MIT, GPC-Aware):** [https://github.com/voyagemobile/vyg-pixel](https://github.com/voyagemobile/vyg-pixel) (`npm install github:voyagemobile/vyg-pixel`, zero-dependency first-party attribution, GPC & consent ad-ID gating, AI referral classification, and Meta CAPI `event_id` pairing)
 - **Node.js & TypeScript Starters (MIT, 10 Templates):** [https://github.com/voyagemobile/vyg-starters](https://github.com/voyagemobile/vyg-starters) (`@vyg/events-client`, Next.js, Webflow/Framer, Segment/RudderStack bridge, Google/TikTok/Meta CAPI attribution, Postgres CDC sync, Klaviyo/Omnisend CSV CLI, Resend & Loops adapters, Stripe PLG webhooks)
 - **MCP Hub, Playbooks & Tool Catalog:** [https://www.vyg.ai/mcp](https://www.vyg.ai/mcp) | [23 Runnable Playbooks](https://www.vyg.ai/mcp/use-cases) | [All 55 Tools](https://www.vyg.ai/mcp/tools)
 - **6-Model Attribution & Stack Calculator:** [https://www.vyg.ai/attribution](https://www.vyg.ai/attribution) | [15-Tool Stack Savings Calculator](https://www.vyg.ai/tools/stack-consolidation-calculator)
@@ -38,7 +39,7 @@ Ask your connected assistant:
 
 > "Register my website `yourdomain.com` for the VYG Web Pixel, show me the `<script>` tag and server-side event ingestion curl, and verify my connected data sources and 14-day event health."
 
-- **Website Pixel (`vyg.js`):** Generated via `manage_data_source` (`op: "register_site"`) with zero API keys needed on the frontend:
+- **Website Pixel (`vyg.js` and `@vyg/pixel`):** Generated via `manage_data_source` (`op: "register_site"`) with zero API keys needed on the frontend, or installed directly as the standalone zero-dependency [`@vyg/pixel`](https://github.com/voyagemobile/vyg-pixel) browser/TS SDK with built-in GPC enforcement, consent gating, and AI referral detection:
   ```html
   <script src="https://cdp.vyg.app/cdp/vyg.js" data-site-key="yourdomain.com" defer></script>
   ```
@@ -288,6 +289,7 @@ Every exposed tool declares explicit MCP annotations (`title`, `readOnlyHint`, `
 ## Links and Support
 
 - Standalone `@vyg/events` SDK (MIT, Dual ESM + CJS): [https://github.com/voyagemobile/vyg-events](https://github.com/voyagemobile/vyg-events)
+- Standalone `@vyg/pixel` Browser & TS SDK (MIT, GPC-Aware): [https://github.com/voyagemobile/vyg-pixel](https://github.com/voyagemobile/vyg-pixel)
 - VYG Starters (MIT Node/TypeScript Templates & Benchmarks): [https://github.com/voyagemobile/vyg-starters](https://github.com/voyagemobile/vyg-starters)
 - VYG MCP Hub & 23 Playbooks: [https://www.vyg.ai/mcp](https://www.vyg.ai/mcp) | [https://www.vyg.ai/mcp/use-cases](https://www.vyg.ai/mcp/use-cases)
 - 6-Model Attribution & Stack Calculator: [https://www.vyg.ai/attribution](https://www.vyg.ai/attribution) | [https://www.vyg.ai/tools/stack-consolidation-calculator](https://www.vyg.ai/tools/stack-consolidation-calculator)
