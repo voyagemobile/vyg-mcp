@@ -5,10 +5,10 @@ Connect any website, store, or API into a unified **customer data warehouse** (V
 - **Official MCP Registry ID:** `ai.vyg/mcp` (`v1.2.0`)
 - **Account MCP Endpoint:** `https://api.vyg.app/mcp` (Streamable HTTP, OAuth 2.1 + PKCE + DCR + CIMD)
 - **Public Onboarding Endpoint:** `https://api.vyg.app/mcp/start` (Streamable HTTP, passwordless 6-digit email code signup)
-- **Node.js & TypeScript Starters (MIT):** [https://github.com/voyagemobile/vyg-starters](https://github.com/voyagemobile/vyg-starters) (`@vyg/events-client`, Next.js pixel, Resend & Loops adapters, Stripe PLG webhooks, Meta CAPI dedup)
+- **Node.js & TypeScript Starters (MIT, 10 Templates):** [https://github.com/voyagemobile/vyg-starters](https://github.com/voyagemobile/vyg-starters) (`@vyg/events-client`, Next.js, Webflow/Framer, Segment/RudderStack bridge, Google/TikTok/Meta CAPI attribution, Postgres CDC sync, Klaviyo/Omnisend CSV CLI, Resend & Loops adapters, Stripe PLG webhooks)
 - **MCP Hub, Playbooks & Tool Catalog:** [https://www.vyg.ai/mcp](https://www.vyg.ai/mcp) | [23 Runnable Playbooks](https://www.vyg.ai/mcp/use-cases) | [All 55 Tools](https://www.vyg.ai/mcp/tools)
 - **6-Model Attribution & Stack Calculator:** [https://www.vyg.ai/attribution](https://www.vyg.ai/attribution) | [15-Tool Stack Savings Calculator](https://www.vyg.ai/tools/stack-consolidation-calculator)
-- **Comparisons (32 Platforms):** [https://www.vyg.ai/compare](https://www.vyg.ai/compare) (Resend, Loops, Klaviyo, Omnisend, HubSpot, Segment, Triple Whale, Northbeam, Hyros, PostHog, n8n, and more)
+- **Buyer Guides & Comparisons:** [All Comparisons](https://www.vyg.ai/compare) | [Best Marketing MCP Servers](https://www.vyg.ai/compare/best-marketing-mcp-servers) | [Best Resend Alternatives](https://www.vyg.ai/compare/best-resend-alternatives) | [Best Loops Alternatives](https://www.vyg.ai/compare/best-loops-alternatives) | [Best Klaviyo Alternatives](https://www.vyg.ai/compare/best-klaviyo-alternatives)
 - **Connect Guide:** [https://www.vyg.ai/connect](https://www.vyg.ai/connect)
 - **API & AI Documentation:** [https://docs.vyg.ai/ai](https://docs.vyg.ai/ai)
 - **Glama Connector Listing:** [https://glama.ai/mcp/connectors/ai.vyg/mcp](https://glama.ai/mcp/connectors/ai.vyg/mcp)
@@ -286,10 +286,10 @@ Every exposed tool declares explicit MCP annotations (`title`, `readOnlyHint`, `
 
 ## Links and Support
 
-- VYG Starters (MIT Node/TypeScript Templates & Events Client): [https://github.com/voyagemobile/vyg-starters](https://github.com/voyagemobile/vyg-starters)
+- VYG Starters (MIT Node/TypeScript Templates & Benchmarks): [https://github.com/voyagemobile/vyg-starters](https://github.com/voyagemobile/vyg-starters)
 - VYG MCP Hub & 23 Playbooks: [https://www.vyg.ai/mcp](https://www.vyg.ai/mcp) | [https://www.vyg.ai/mcp/use-cases](https://www.vyg.ai/mcp/use-cases)
 - 6-Model Attribution & Stack Calculator: [https://www.vyg.ai/attribution](https://www.vyg.ai/attribution) | [https://www.vyg.ai/tools/stack-consolidation-calculator](https://www.vyg.ai/tools/stack-consolidation-calculator)
-- 32 Platform Comparisons: [https://www.vyg.ai/compare](https://www.vyg.ai/compare)
+- Buyer Guides: [Best Marketing MCP Servers](https://www.vyg.ai/compare/best-marketing-mcp-servers) | [Best Resend Alternatives](https://www.vyg.ai/compare/best-resend-alternatives) | [Best Loops Alternatives](https://www.vyg.ai/compare/best-loops-alternatives) | [Best Klaviyo Alternatives](https://www.vyg.ai/compare/best-klaviyo-alternatives) | [All Comparisons](https://www.vyg.ai/compare)
 - Connect Guide (human & assistant readable): [https://www.vyg.ai/connect](https://www.vyg.ai/connect)
 - Documentation: [https://docs.vyg.ai/ai](https://docs.vyg.ai/ai)
 - Privacy Policy: [https://www.vyg.ai/privacy](https://www.vyg.ai/privacy)

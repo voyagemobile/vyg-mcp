@@ -42,6 +42,12 @@
       "pattern": "service@vyg\\.ai",
       "rule": "pii/email",
       "reason": "Official public VYG support contact email listed in Cline installation instructions"
+    },
+    {
+      "path": "llms-install.md",
+      "pattern": "https://github\\.com/",
+      "rule": "ref/repo-or-pr",
+      "reason": "Canonical public URL of VYG companion MIT starter templates repository"
     }
   ]
 }

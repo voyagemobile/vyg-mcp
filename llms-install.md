@@ -58,4 +58,14 @@ Once connected, verify the session with a read-only call:
 
 > "Check my VYG brand profile, connected data sources, and remaining setup steps."
 
+## Starter Templates & Architecture Guides
+
+- **MIT Node.js & TypeScript Starters (`vyg-starters`):** `https://github.com/voyagemobile/vyg-starters`
+- **6-Model Multi-Touch Attribution:** `https://www.vyg.ai/attribution`
+- **15-Tool Stack Savings Calculator:** `https://www.vyg.ai/tools/stack-consolidation-calculator`
+- **Best Marketing MCP Servers:** `https://www.vyg.ai/compare/best-marketing-mcp-servers`
+- **Best Resend Alternatives:** `https://www.vyg.ai/compare/best-resend-alternatives`
+- **Best Loops Alternatives:** `https://www.vyg.ai/compare/best-loops-alternatives`
+- **Best Klaviyo Alternatives:** `https://www.vyg.ai/compare/best-klaviyo-alternatives`
+
 Support: `service@vyg.ai` | Docs: `https://docs.vyg.ai/ai` | Privacy: `https://www.vyg.ai/privacy` | Terms: `https://www.vyg.ai/terms`
