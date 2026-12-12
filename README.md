@@ -270,6 +270,15 @@ Every exposed tool declares explicit MCP annotations (`title`, `readOnlyHint`, `
 
 ---
 
+## Category Guides, Free Tools & 2026 Pricing Benchmark
+
+- **Core Channel & Automation Guides:** [Email Marketing](https://www.vyg.ai/email-marketing) | [SMS Marketing](https://www.vyg.ai/sms-marketing) | [SMS for Ecommerce](https://www.vyg.ai/sms-for-ecommerce) | [SMS for Business](https://www.vyg.ai/sms-for-business) | [Marketing Automation](https://www.vyg.ai/marketing-automation) | [Abandoned Cart Recovery](https://www.vyg.ai/abandoned-cart-recovery) | [Transactional Email](https://www.vyg.ai/transactional-email) | [Transactional SMS](https://www.vyg.ai/transactional-sms)
+- **Free Interactive Calculators:** [Email & SMS ROI Calculator](https://www.vyg.ai/tools/email-and-sms-roi-calculator) | [SMS Character & Cost Counter](https://www.vyg.ai/tools/sms-character-and-cost-counter) | [SMS Compliance & Quiet Hours Checker](https://www.vyg.ai/tools/sms-compliance-and-quiet-hours-checker)
+- **Copy-and-Paste Template Libraries:** [SMS Marketing Templates](https://www.vyg.ai/templates/sms-marketing) | [Email Marketing Templates](https://www.vyg.ai/templates/email-marketing)
+- **Open 2026 Pricing Benchmark:** [2026 Email & SMS Pricing Index (14 Platforms x 6 List Sizes)](https://www.vyg.ai/research/2026-email-and-sms-pricing-index)
+
+---
+
 ## Repository Contents
 
 - `.claude-plugin/plugin.json`: Claude Plugin Directory manifest (`vyg@1.2.0`, MIT)
