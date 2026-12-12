@@ -114,7 +114,7 @@ This repository ships as a validated Claude Plugin (`.claude-plugin/plugin.json`
 - **`vyg-email-migration`:** Dedicated end-to-end migration playbook for Resend, Loops (`loops.so`), Klaviyo, and Omnisend into VYG Profiles (`$0/mo` ClickHouse customer data warehouse), 6-model attribution, Meta CAPI, `$5/10k` verified SES email, SMS, Workflows, and trained human-agent Conversations with fail-closed suppression imports first.
 - **`vyg-stack-audit`:** Read-only 6-pillar audit of your customer data warehouse, email deliverability, SMS, sign-up forms, workflows, and trained human-agent conversation insights with rubric-scored recommendations.
 - **`vyg-workflow-builder`:** Draft-first builder for event-driven email, SMS, and trained human-agent conversation workflows, email templates, broadcasts, sign-up forms, and discounts with strict pre-send preview and confirmation gates.
-- **`vyg-migration-planner`:** End-to-end migration planner mapping Resend, Loops (`loops.so`), Klaviyo, Omnisend, HubSpot, Segment, Triple Whale, Northbeam, n8n, Attentive, or Postscript setups into VYG Profiles (`$0/mo` ClickHouse customer data warehouse), 6-model Attribution, `$5/10k` Email, SMS, Workflows, and trained human-agent Conversations.
+- **`vyg-migration-planner`:** End-to-end migration planner mapping Resend, Loops (`loops.so`), Klaviyo, Omnisend, HubSpot, Segment, Triple Whale, Northbeam, Attentive, Postscript, or workflow automation setups into VYG Profiles (`$0/mo` ClickHouse customer data warehouse), 6-model Attribution, `$5/10k` Email, SMS, Workflows, and trained human-agent Conversations.
 
 Install in Claude Code:
 
