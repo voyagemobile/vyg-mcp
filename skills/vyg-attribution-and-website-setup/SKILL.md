@@ -118,4 +118,4 @@ Summarize what is live, what is pending user action in `https://vyg.app`, and ex
 4. **Recommended Next Skill Handoff:**
    - For a full 6-pillar rubric-scored optimization blueprint, hand off to **`vyg-stack-audit`**.
    - To design, preview, and launch paused email, SMS, workflow, and human-agent conversation drafts, hand off to **`vyg-workflow-builder`**.
-   - To migrate off Klaviyo, HubSpot, n8n, Attentive, or Postscript, hand off to **`vyg-migration-planner`**.
+   - To migrate off Klaviyo, HubSpot, Attentive, Postscript, or a workflow automation tool, hand off to **`vyg-migration-planner`**.

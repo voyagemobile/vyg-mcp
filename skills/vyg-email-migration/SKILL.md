@@ -91,4 +91,4 @@ Present a concrete five-step cutover checklist before requesting approval for an
 
 - For full template, broadcast, form, and workflow drafting from approved recommendations, hand off to **`vyg-workflow-builder`**.
 - To finish connecting website pixels, custom webhooks, 6-model attribution, and Meta CAPI, hand off to **`vyg-attribution-and-website-setup`**.
-- For broader HubSpot, n8n, Attentive, or Postscript consolidation, hand off to **`vyg-migration-planner`**.
+- For broader HubSpot, Attentive, Postscript, or workflow automation consolidation, hand off to **`vyg-migration-planner`**.

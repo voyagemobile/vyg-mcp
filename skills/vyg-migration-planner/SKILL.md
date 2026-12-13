@@ -1,25 +1,25 @@
 ---
 name: vyg-migration-planner
-description: Map existing HubSpot, Klaviyo, n8n, Attentive, or Postscript setups into VYG Profiles (customer data warehouse), Flows, Email, SMS, and trained human-agent Conversations via VYG MCP (https://api.vyg.app/mcp). Runs non-destructive inventory and dry-run previews first, documents parity gaps honestly, and outputs a phased zero-downtime cutover plan.
+description: Map existing HubSpot, Klaviyo, Attentive, Postscript, or workflow automation setups into VYG Profiles (customer data warehouse), Flows, Email, SMS, and trained human-agent Conversations via VYG MCP (https://api.vyg.app/mcp). Runs non-destructive inventory and dry-run previews first, documents parity gaps honestly, and outputs a phased zero-downtime cutover plan.
 ---
 
 # VYG Migration Planner
 
-Inspect the connected VYG workspace and map an existing **HubSpot**, **Klaviyo**, **n8n**, **Attentive**, or **Postscript** setup into VYG Profiles (customer data warehouse), Flows, Email, SMS, and trained human-agent Conversations through `https://api.vyg.app/mcp`.
+Inspect the connected VYG workspace and map an existing **HubSpot**, **Klaviyo**, **Attentive**, **Postscript**, or workflow automation setup into VYG Profiles (customer data warehouse), Flows, Email, SMS, and trained human-agent Conversations through `https://api.vyg.app/mcp`.
 
 ## Hard Migration Rules
 
 - **Dry-run and preview first:** Never import contacts, import templates, overwrite suppressions, or turn on replacement flows until the user has reviewed the dry-run preview and confirmed the cutover checklist.
 - **Suppressions before subscribers, always:** Never risk emailing or texting an opted-out contact. Always plan and verify suppression/opt-out imports (`import_email_contacts` `import_suppressions`, unsubscribed rows in `import_subscribers`) before importing subscribed audiences.
 - **No secret collection in chat:** Never ask the user to paste a Klaviyo, HubSpot, Attentive, Postscript, or Shopify API key or password into chat. Third-party connections happen through `https://vyg.app` (Settings > Integrations) or OAuth links returned by `setup` (`connect_store`).
-- **Be honest about gaps:** State clearly what VYG replaces natively via MCP today, what needs a custom webhook/event definition (`manage_data_source`), what belongs in `vyg.app` UI, and what (such as arbitrary back-office SaaS glue in n8n or CRM deal pipelines in HubSpot) should stay external or connect via webhooks.
+- **Be honest about gaps:** State clearly what VYG replaces natively via MCP today, what needs a custom webhook/event definition (`manage_data_source`), what belongs in `vyg.app` UI, and what (such as arbitrary back-office SaaS glue or CRM deal pipelines in HubSpot) should stay external or connect via webhooks.
 - **VYG naming policy:** Call VYG Profiles a **customer data warehouse**. Describe **VYG Conversations** strictly as **trained human agents (real people)**, never AI, bots, or chatbots.
 
 ## Step 1: Inventory the target VYG workspace (read-only)
 
 1. Call `list_tools`, `get_brand`, and `setup` (`status`) / `setup_status` to check account readiness and granted OAuth scopes.
 2. Call `data_sources` (`list`), `email_setup` (`domains`, `address`, `deliverability`), `segments` (`list`), `campaigns` (`list`, `options`), `signup_forms` (`list`), and `companies` (`list`, for B2B accounts) to see what is already live in VYG.
-3. Ask the user which source platform(s) they are migrating from (`Klaviyo`, `HubSpot`, `n8n`, `Attentive`, `Postscript`, or a combination) and what exports or live connections are available.
+3. Ask the user which source platform(s) they are migrating from (`Klaviyo`, `HubSpot`, `Attentive`, `Postscript`, a workflow automation tool, or a combination) and what exports or live connections are available.
 4. **If migrating from Klaviyo and Klaviyo is connected in VYG:**
    - Call `klaviyo` (`guide`, `read`) to inspect existing lists, segments, flows, campaigns, templates, and 90-day metrics (read-only).
    - Call `klaviyo_import` with default **`dry_run: true`** to preview every mapped flow step, unmapped template variable, quality-gate failure, and manual-review gap while writing nothing.
@@ -47,13 +47,13 @@ Use the matching platform map below and ground every target capability in what S
 | Marketing email & nurture | VYG Email Templates, Broadcasts & Workflows | `manage_email_template`, `manage_email_broadcast`, `manage_campaign`. |
 | Sales CRM deal board / pipelines | Parity note | Keep existing CRM pipeline or bridge deal-stage webhooks into VYG custom events (`manage_data_source` `create_source` + `create_event`) so VYG triggers email, SMS, and trained human-agent follow-up automatically. |
 
-### C. Migrating from n8n
-| n8n workflow pattern | VYG target | VYG MCP tools & notes |
+### C. Migrating from a workflow automation tool
+| Existing workflow pattern | VYG target | VYG MCP tools & notes |
 |---|---|---|
 | Webhook ingestion & event normalization | VYG Custom Data Sources & Event Definitions | Replace fragile glue nodes with `manage_data_source` (`create_source` + `create_event`) feeding directly into VYG Profiles (customer data warehouse). |
 | Scheduled polling & audience syncs | VYG Dynamic Segments | Replace cron sync jobs with real-time segment rules (`segments` `catalog`/`estimate` -> `manage_segment` `create`, refreshed within 15 minutes). |
 | Multi-step email/SMS/agent messaging flows | VYG Native Event Flows | Rebuild triggers, waits, splits, and messaging steps inside `manage_campaign` (paused drafts) and `manage_email_broadcast`, removing custom retry/suppression glue code. |
-| Non-marketing internal/back-office orchestration | Parity note | Keep n8n for internal finance, ERP, or non-customer system glue; have n8n emit clean customer events to a VYG custom data source webhook. |
+| Non-marketing internal/back-office orchestration | Parity note | Keep the existing tool for internal finance, ERP, or non-customer system glue; have it emit clean customer events to a VYG custom data source webhook. |
 
 ### D. Migrating from Attentive or Postscript
 | Attentive / Postscript asset | VYG target | VYG MCP tools & notes |

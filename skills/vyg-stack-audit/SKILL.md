@@ -71,4 +71,4 @@ Structure the final output in five clear sections:
    - Required VYG MCP tool or vyg.app action to execute
 5. **Recommended Next Skill Handoff:**
    - To build paused draft workflows, email templates, broadcasts, or sign-up forms from approved recommendations, hand off to **`vyg-workflow-builder`**.
-   - To consolidate HubSpot, Klaviyo, n8n, Attentive, or Postscript into VYG, hand off to **`vyg-migration-planner`**.
+   - To consolidate HubSpot, Klaviyo, Attentive, Postscript, or a workflow automation tool into VYG, hand off to **`vyg-migration-planner`**.
